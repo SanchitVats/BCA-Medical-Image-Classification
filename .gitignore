@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets (downloaded by download_dataset.py)
+data/*
+!data/.gitkeep
+
+# Trained models: shared via GitHub Releases, not committed
+models/*
+!models/.gitkeep
+
+# Logs: keep only result tables and confusion matrices
+logs/*
+!logs/.gitkeep
+!logs/results.csv
+!logs/*_per_class.csv
+!logs/*_confusion_matrix.png
+
+# Secrets 
+kaggle.json
+access_token
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
